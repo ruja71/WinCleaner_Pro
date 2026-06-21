@@ -1,0 +1,20 @@
+# Build (ignore source build artifacts only)
+bin/
+obj/
+publish*/
+
+# IDE
+.vs/
+*.user
+*.suo
+*.sln.docstates
+*.DotSettings
+
+# OS
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Project
+*.nupkg
+*.log
